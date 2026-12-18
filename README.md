@@ -4,7 +4,7 @@
 
 ### Senior product leader. I shipped AI to 250M+ phones, and now I build products myself.
 
-[![Credential](https://img.shields.io/badge/ISB_MBA-Flagbearer_Award_(top_1%25)-orange?style=for-the-badge)](https://aksheywalia.in)
+[![Credential](https://img.shields.io/badge/ISB_MBA-Flagbearer_Award_(top_1%25)-orange?style=for-the-badge)](https://www.aksheywalia.com)
 
 </div>
 
@@ -73,7 +73,7 @@ The rent-payment product I ran at India's property marketplace.
 I'm based in Bengaluru.
 
 - 💼 **[LinkedIn](https://www.linkedin.com/in/aksheywalia/)**, which is the fastest way to reach me
-- 🌐 **[aksheywalia.in](https://aksheywalia.in)**, my portfolio, with a voice AI you can talk to
+- 🌐 **[aksheywalia.com](https://www.aksheywalia.com)**, my portfolio, with a voice AI you can talk to
 - 📧 aksheyw [at] gmail [dot] com
 
 ## How I actually build these
